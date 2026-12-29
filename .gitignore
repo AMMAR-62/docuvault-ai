@@ -11,6 +11,7 @@ __pycache__/
 .venv/
 venv/
 docuvault.db
+test_docuvault.db
 qdrant_data/
 
 # Node / Next.js
