@@ -1,0 +1,50 @@
+[
+  {
+    "id": "eval-1",
+    "tenant_id": "acme_corp",
+    "role": "Finance",
+    "question": "What is the total amount due and settlement date for CoreCompute GPU Cloud invoice INV-2026-8841?",
+    "expected_chunk_ids": ["acme-inv-p1-tbl", "acme-inv-p2-txt"],
+    "expected_keywords": ["154,070.00", "INV-2026-8841", "CoreCompute", "January 5, 2027"]
+  },
+  {
+    "id": "eval-2",
+    "tenant_id": "acme_corp",
+    "role": "Finance",
+    "question": "What approval is required for vendor invoices exceeding $50,000?",
+    "expected_chunk_ids": ["acme-inv-p2-txt"],
+    "expected_keywords": ["dual", "VP of Finance", "Procurement Controller", "15 business days"]
+  },
+  {
+    "id": "eval-3",
+    "tenant_id": "acme_corp",
+    "role": "Admin",
+    "question": "What is the executive annual performance bonus percentage and RSU vesting schedule?",
+    "expected_chunk_ids": ["acme-hr-p1-txt"],
+    "expected_keywords": ["35%", "122%", "4 years", "double-trigger"]
+  },
+  {
+    "id": "eval-4",
+    "tenant_id": "acme_corp",
+    "role": "Guest",
+    "question": "What are the API rate limits and P95 latency target for /v2/query?",
+    "expected_chunk_ids": ["acme-api-p1-txt", "acme-api-p2-tbl"],
+    "expected_keywords": ["1,200", "2,000", "429", "520 ms"]
+  },
+  {
+    "id": "eval-5",
+    "tenant_id": "finedge_labs",
+    "role": "Finance",
+    "question": "What was FinEdge Labs Q4 2026 CET1 Capital Ratio and Liquidity Coverage Ratio?",
+    "expected_chunk_ids": ["finedge-basel-p1-tbl"],
+    "expected_keywords": ["14.8%", "136%", "CET1", "10.5%"]
+  },
+  {
+    "id": "eval-6",
+    "tenant_id": "finedge_labs",
+    "role": "Guest",
+    "question": "How do I install and initialize the FinEdge Python SDK?",
+    "expected_chunk_ids": ["finedge-sdk-p1-txt"],
+    "expected_keywords": ["pip install finedge-sdk", "FinEdgeClient", "stream_quotes"]
+  }
+]
